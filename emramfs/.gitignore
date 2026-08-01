@@ -1,0 +1,11 @@
+# Build artifacts
+emramfs
+emramfs.rel
+emramfs.san
+emramfs.dbg
+emramfs.unit
+*.o
+dist/
+
+# Test output
+emramfs-test-*/
